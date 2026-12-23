@@ -1,0 +1,110 @@
+{
+  "about": "Questions with the chunk that answers them.",
+  "questions": [
+    {
+      "q": "How long is the Python course?",
+      "answers": [
+        [
+          "courses_guide.md",
+          "8 weeks, 16 sessions"
+        ]
+      ]
+    },
+    {
+      "q": "Do I need Python before the web course?",
+      "answers": [
+        [
+          "courses_guide.md",
+          "Requires Python basics"
+        ]
+      ]
+    },
+    {
+      "q": "What do you learn in data analysis?",
+      "answers": [
+        [
+          "courses_guide.md",
+          "Excel, SQL"
+        ]
+      ]
+    },
+    {
+      "q": "Is there a placement test for English?",
+      "answers": [
+        [
+          "courses_guide.md",
+          "placement interview"
+        ]
+      ]
+    },
+    {
+      "q": "Can I pay in two parts?",
+      "answers": [
+        [
+          "policies.txt",
+          "two equal parts"
+        ]
+      ]
+    },
+    {
+      "q": "How do I get a refund?",
+      "answers": [
+        [
+          "policies.txt",
+          "full refund"
+        ]
+      ]
+    },
+    {
+      "q": "Is there a student discount?",
+      "answers": [
+        [
+          "policies.txt",
+          "10 percent"
+        ]
+      ]
+    },
+    {
+      "q": "Do I get a certificate?",
+      "answers": [
+        [
+          "policies.txt",
+          "certificate of completion"
+        ]
+      ]
+    },
+    {
+      "q": "العنوان فين؟",
+      "answers": [
+        [
+          "faq_ar.md",
+          "شارع الجامعة"
+        ]
+      ]
+    },
+    {
+      "q": "في دراسة أونلاين؟",
+      "answers": [
+        [
+          "faq_ar.md",
+          "أونلاين"
+        ]
+      ]
+    },
+    {
+      "q": "لو لغيت هسترجع فلوسي؟",
+      "answers": [
+        [
+          "faq_ar.md",
+          "تسترجع"
+        ]
+      ]
+    }
+  ],
+  "out_of_scope": [
+    "Do you have a swimming pool?",
+    "What is the capital of France?",
+    "هل عندكم سكن للطلبة؟",
+    "Do you teach medicine?"
+  ]
+}

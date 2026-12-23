@@ -1,0 +1,108 @@
+[
+  {
+    "id": 1,
+    "name": "Python Basics",
+    "name_ar": "أساسيات بايثون",
+    "track": "programming",
+    "fee_egp": 1800,
+    "keywords": "python programming بايثون برمجة",
+    "groups": [
+      {
+        "code": "PY-1",
+        "starts_in_days": 7,
+        "days": "Saturday & Tuesday",
+        "time": "18:00",
+        "capacity": 20
+      },
+      {
+        "code": "PY-2",
+        "starts_in_days": 21,
+        "days": "Sunday & Wednesday",
+        "time": "16:00",
+        "capacity": 20
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Web Development with FastAPI",
+    "name_ar": "تطوير الويب",
+    "track": "programming",
+    "fee_egp": 3000,
+    "keywords": "web backend fastapi ويب باك اند",
+    "groups": [
+      {
+        "code": "WEB-1",
+        "starts_in_days": 14,
+        "days": "Monday & Thursday",
+        "time": "18:00",
+        "capacity": 15
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Data Analysis",
+    "name_ar": "تحليل البيانات",
+    "track": "data",
+    "fee_egp": 2500,
+    "keywords": "data analysis excel sql داتا بيانات تحليل",
+    "groups": [
+      {
+        "code": "DA-1",
+        "starts_in_days": 10,
+        "days": "Friday",
+        "time": "10:00",
+        "capacity": 18
+      },
+      {
+        "code": "DA-2",
+        "starts_in_days": 30,
+        "days": "Saturday & Tuesday",
+        "time": "19:00",
+        "capacity": 18
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "UI/UX Design",
+    "name_ar": "تصميم واجهات المستخدم",
+    "track": "design",
+    "fee_egp": 2200,
+    "keywords": "ui ux design figma تصميم ديزاين",
+    "groups": [
+      {
+        "code": "UX-1",
+        "starts_in_days": 12,
+        "days": "Sunday & Wednesday",
+        "time": "17:00",
+        "capacity": 3
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "English Conversation",
+    "name_ar": "محادثة إنجليزية",
+    "track": "languages",
+    "fee_egp": 1200,
+    "keywords": "english conversation انجليزي إنجليزية محادثة",
+    "groups": [
+      {
+        "code": "EN-1",
+        "starts_in_days": 5,
+        "days": "Monday & Thursday",
+        "time": "17:00",
+        "capacity": 12
+      },
+      {
+        "code": "EN-2",
+        "starts_in_days": 19,
+        "days": "Friday",
+        "time": "14:00",
+        "capacity": 12
+      }
+    ]
+  }
+]
