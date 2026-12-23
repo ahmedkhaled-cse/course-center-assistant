@@ -8,7 +8,7 @@ import structlog
 from pydantic import BaseModel, Field, ValidationError
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.api.schemas.enrollments import GROUP_PATTERN, PHONE_PATTERN, REFERENCE_PATTERN
+from app.api.schemas.enrollments import GROUP_PATTERN, NO_NUL_PATTERN, PHONE_PATTERN, REFERENCE_PATTERN
 from app.core.config import Settings
 from app.core.enums import ChangeAction, ToolName
 from app.core.errors import AppError
@@ -44,7 +44,7 @@ class CheckGroups(BaseModel):
 class Enroll(BaseModel):
     """Take a seat for the student in a group. The student is asked to confirm before anything is saved."""
     group: str = Field(pattern=GROUP_PATTERN, description=GROUP)
-    student_name: str = Field(min_length=2, max_length=80, description="The student's full name")
+    student_name: str = Field(min_length=2, max_length=80, pattern=NO_NUL_PATTERN, description="The student's full name")
     phone: str = Field(pattern=PHONE_PATTERN, description="Egyptian mobile number, 11 digits, like 01012345678")
 
 
